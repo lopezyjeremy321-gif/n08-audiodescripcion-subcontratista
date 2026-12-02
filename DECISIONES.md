@@ -9,3 +9,4 @@
 | 2026-12-02 | Minutos humanos por minuto **estimados** (12/16/5/6); tiempo de máquina **medido** en PP6 (256,4 s/min). | PP6 delegó la revisión y no midió el tiempo humano. Medirlo en las primeras pruebas de proveedor. |
 | 2026-12-02 | La lista de proveedores la investigó un subagente leyendo solo páginas públicas; cada URL se abrió. | El prompt prohíbe inventar. Resultado clave: casi todos los registros son para personas individuales, y 3Play Media prohíbe subcontratar. |
 | 2026-12-02 | Fuentes: Gloock 400, Inter Tight 400/700, Martian Mono 400 (OFL-1.1, Fontsource 5.3 vía jsDelivr). | Combinación no usada en otros proyectos; permiso de descargas abiertas. |
+| 2026-12-02 | Se añade el servicio de PDF accesibles (P18) a la página, como pide la lista auditada (N8 «añade PDFs»): US$300–900 por 20 documentos. **[inferencia]** | El rango sale de la lista auditada; las cifras de P18 (20/20 en veraPDF) son medidas. |
