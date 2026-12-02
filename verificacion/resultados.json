@@ -1,0 +1,96 @@
+{
+ "fecha": "2026-12-02",
+ "muestras": [
+  {
+   "id": "clip1",
+   "lang": "en",
+   "modo": "estandar",
+   "inicio": 0,
+   "duracion": 120.0,
+   "descripciones": 24,
+   "kb": 3403
+  },
+  {
+   "id": "clip1",
+   "lang": "es",
+   "modo": "estandar",
+   "inicio": 0,
+   "duracion": 120.0,
+   "descripciones": 24,
+   "kb": 3405
+  },
+  {
+   "id": "clip2",
+   "lang": "en",
+   "modo": "estandar",
+   "inicio": 120,
+   "duracion": 120.0,
+   "descripciones": 18,
+   "kb": 3653
+  },
+  {
+   "id": "clip2",
+   "lang": "es",
+   "modo": "estandar",
+   "inicio": 120,
+   "duracion": 120.0,
+   "descripciones": 18,
+   "kb": 3656
+  },
+  {
+   "id": "clip3",
+   "lang": "en",
+   "modo": "extendida",
+   "inicio": 0,
+   "duracion": 120.0,
+   "descripciones": 24,
+   "kb": 3393
+  },
+  {
+   "id": "clip3",
+   "lang": "es",
+   "modo": "extendida",
+   "inicio": 0,
+   "duracion": 120.0,
+   "descripciones": 24,
+   "kb": 3393
+  }
+ ],
+ "mapa_clip1": {
+  "dialogo": 3,
+  "descripciones": 24
+ },
+ "selector": {
+  "src": "clip2-es.mp4",
+  "duracion": 120,
+  "pistas": [
+   "clip2-es-subtitulos.vtt",
+   "clip2-es-descripciones.vtt"
+  ],
+  "enlaces": [
+   "clip2-es.mp4",
+   "clip2-es-descripciones.vtt",
+   "clip2-es-subtitulos.vtt",
+   "clip2-es-guion.txt"
+  ]
+ },
+ "axe_violaciones_total": 0,
+ "paginas_x_modos": 4,
+ "errores_js": 0,
+ "movil_sin_scroll_horizontal": true,
+ "pruebas": {
+  "ejecutadas": 10,
+  "ok": true,
+  "saltadas": 0
+ },
+ "criterios": {
+  "mapa_con_datos_reales": true,
+  "selector_cambia_clip_e_idioma": true,
+  "descargas_del_clip_elegido": true,
+  "documentos_y_archivos_servidos": true,
+  "axe_0": true,
+  "movil_ok": true,
+  "sin_errores_js": true,
+  "pruebas_ok": true
+ }
+}

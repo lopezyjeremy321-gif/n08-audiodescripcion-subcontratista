@@ -1,0 +1,42 @@
+{
+ "axe": {
+  "/vendors/audio-description/ light": [],
+  "/es/audiodescripcion/ light": [],
+  "/vendors/audio-description/ dark": [],
+  "/es/audiodescripcion/ dark": []
+ },
+ "movil_sin_scroll_horizontal /vendors/audio-description/": true,
+ "movil_sin_scroll_horizontal /es/audiodescripcion/": true,
+ "mapa": {
+  "dialogo": 3,
+  "descripciones": 24
+ },
+ "selector": {
+  "src": "clip2-es.mp4",
+  "duracion": 120,
+  "pistas": [
+   "clip2-es-subtitulos.vtt",
+   "clip2-es-descripciones.vtt"
+  ],
+  "enlaces": [
+   "clip2-es.mp4",
+   "clip2-es-descripciones.vtt",
+   "clip2-es-subtitulos.vtt",
+   "clip2-es-guion.txt"
+  ]
+ },
+ "archivos": {
+  "/docs/GUIA-ESTILO.md": true,
+  "/docs/CHECKLIST-QA.md": true,
+  "/docs/ACUERDO-SUBCONTRATACION.md": true,
+  "/docs/NDA.md": true,
+  "/docs/SLA.md": true,
+  "/docs/PRUEBA-CAPACIDAD.md": true,
+  "/muestras/clip2-es.mp4": true,
+  "/muestras/clip2-es-descripciones.vtt": true,
+  "/muestras/clip2-es-subtitulos.vtt": true,
+  "/muestras/clip2-es-guion.txt": true
+ },
+ "errores_js": [],
+ "axe_total": 0
+}
