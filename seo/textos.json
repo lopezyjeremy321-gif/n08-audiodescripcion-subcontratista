@@ -1,18 +1,18 @@
 {
   "/vendors/audio-description/": {
-    "title": "Spanish audio description subcontractor for vendors",
-    "description": "White-label audio description in Spanish and English for accessibility and localization vendors: WebVTT, mixed track and script, from US$8 per minute."
+    "title": "Spanish audio description for accessibility vendors",
+    "description": "White-label audio description in Spanish and English for accessibility vendors: WebVTT, mixed track and script, from US$8 a minute. Request a free test."
   },
   "/": {
-    "title": "Spanish audio description subcontractor for vendors",
-    "description": "White-label audio description in Spanish and English for accessibility and localization vendors: WebVTT, mixed track and script, from US$8 per minute."
+    "title": "Spanish audio description for accessibility vendors",
+    "description": "White-label audio description in Spanish and English for accessibility vendors: WebVTT, mixed track and script, from US$8 a minute. Request a free test."
   },
   "/es/audiodescripcion/": {
-    "title": "Audiodescripción en español para proveedores, marca blanca",
-    "description": "Audiodescripción en español e inglés con su marca para proveedores de accesibilidad y localización: WebVTT, pista mezclada y guion, desde US$8 por minuto."
+    "title": "Audiodescripción en español para proveedores | Jeiperd",
+    "description": "Audiodescripción en español e inglés con su marca para proveedores de accesibilidad: WebVTT, pista mezclada y guion, desde US$8 el minuto. Pida una prueba."
   },
   "/es/": {
-    "title": "Audiodescripción en español para proveedores, marca blanca",
-    "description": "Audiodescripción en español e inglés con su marca para proveedores de accesibilidad y localización: WebVTT, pista mezclada y guion, desde US$8 por minuto."
+    "title": "Audiodescripción en español para proveedores | Jeiperd",
+    "description": "Audiodescripción en español e inglés con su marca para proveedores de accesibilidad: WebVTT, pista mezclada y guion, desde US$8 el minuto. Pida una prueba."
   }
 }

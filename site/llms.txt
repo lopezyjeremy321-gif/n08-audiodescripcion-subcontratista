@@ -1,10 +1,10 @@
-# Spanish audio description subcontractor for vendors
+# Spanish audio description for accessibility vendors
 
-> White-label audio description in Spanish and English for accessibility and localization vendors: WebVTT, mixed track and script, from US$8 per minute.
+> White-label audio description in Spanish and English for accessibility vendors: WebVTT, mixed track and script, from US$8 a minute. Request a free test.
 
 ## Pages
-- [Spanish audio description subcontractor for vendors](https://n08-audiodescripcion-subcontratista.vercel.app/vendors/audio-description/): White-label audio description in Spanish and English for accessibility and localization vendors: WebVTT, mixed track and script, from US$8 per minute.
-- [Audiodescripción en español para proveedores, marca blanca](https://n08-audiodescripcion-subcontratista.vercel.app/es/audiodescripcion/): Audiodescripción en español e inglés con su marca para proveedores de accesibilidad y localización: WebVTT, pista mezclada y guion, desde US$8 por minuto.
+- [Spanish audio description for accessibility vendors](https://n08-audiodescripcion-subcontratista.vercel.app/vendors/audio-description/): White-label audio description in Spanish and English for accessibility vendors: WebVTT, mixed track and script, from US$8 a minute. Request a free test.
+- [Audiodescripción en español para proveedores | Jeiperd](https://n08-audiodescripcion-subcontratista.vercel.app/es/audiodescripcion/): Audiodescripción en español e inglés con su marca para proveedores de accesibilidad: WebVTT, pista mezclada y guion, desde US$8 el minuto. Pida una prueba.
 
 ## About
 - Built and operated by Jeiperd Solutions (Jeremy López, Dominican Republic). All services and case studies: https://jeiperd-servicios.vercel.app/all-services/

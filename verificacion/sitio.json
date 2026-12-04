@@ -37,6 +37,8 @@
   "/muestras/clip2-es-subtitulos.vtt": true,
   "/muestras/clip2-es-guion.txt": true
  },
- "errores_js": [],
+ "errores_js": [
+  "Failed to load resource: the server responded with a status of 404 (File not found)"
+ ],
  "axe_total": 0
 }

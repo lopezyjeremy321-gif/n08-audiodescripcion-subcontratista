@@ -27,11 +27,11 @@ DOCS = [("GUIA-ESTILO.md", "Audio description style guide (EN/ES)", "Guía de es
         ("SLA.md", "Turnaround SLA", "SLA de plazos"), ("PRUEBA-CAPACIDAD.md", "Vendor test workflow", "Flujo de la prueba de capacidad")]
 
 T = {
-    "en": {"path": "/vendors/audio-description/", "other": "/es/audiodescripcion/", "ol": "Español", "title": "Audio description and Spanish subtitles · subcontractor for accessibility vendors",
-           "desc": "Subcontractor for accessibility providers, localization companies and video producers: audio description in English and Spanish (standard and extended), Spanish subtitles and subtitle translation, white-label, with WebVTT descriptions, mixed tracks and scripts.",
+    "en": {"path": "/vendors/audio-description/", "other": "/es/audiodescripcion/", "ol": "Español", "title": "Spanish audio description for accessibility vendors",
+           "desc": "White-label audio description in Spanish and English for accessibility vendors: WebVTT, mixed track and script, from US$8 a minute. Request a free test.",
            "skip": "Skip to content", "tag": "N8 · For vendors", "reg": "WCAG 2.1 AA · 1.2.5 Audio Description (Prerecorded)",
-           "h1": "Spanish audio description is hard to source. I deliver it, and English too, under your brand.",
-           "hero": "I'm a subcontractor for accessibility providers, localization companies and educational video producers. AI drafts and voices; I'm a native Spanish speaker and I review every description against the picture and the dialogue. You get WebVTT descriptions, a mixed track and the script, in your format.",
+           "h1": "Spanish and English audio description, white-label for accessibility vendors",
+           "hero": "Spanish audio description is hard to source. I deliver it, and English too, under your brand. I'm a subcontractor for accessibility providers, localization companies and educational video producers. AI drafts and voices; I'm a native Spanish speaker and I review every description against the picture and the dialogue. You get WebVTT descriptions, a mixed track and the script, in your format, for WCAG 2.1 AA success criterion 1.2.5 (Audio Description, Prerecorded).",
            "cta": "Watch the samples", "cta2": "Request a free vendor test",
            "mapa_h": "Where the descriptions go: clip 1, first 2 minutes (real data)", "mapa_dlg": "Dialogue", "mapa_ad": "Descriptions", "mapa_nota": "{d} descriptions placed in the gaps of {s} dialogue lines; none overlaps the dialogue.",
            "cap_h": "What I deliver", "cap": [("Languages", "English and Spanish (Latin American by default; Spain on request). Spanish audio description is the gap most vendors can't fill."),
@@ -40,18 +40,18 @@ T = {
                                             ("Accessible PDFs (ADA Title II)", "Remediation to PDF/UA-1 with human review, US$300–900 per 20 documents. In P18, 20 of 20 remediated PDFs passed veraPDF (0 of 20 originals did)."),
                                             ("White label", "Your brand, your client relationship. I never contact your clients.")],
            "muestras_h": "Samples", "muestras_p": "“Sintel” (© Blender Foundation, CC BY 3.0), described with my P6 pipeline. Choose a clip and a language. Turn on “Descriptions (text)” to read the descriptions while you watch.",
-           "clips": {"clip1": "Clip 1 · standard · 0:00–2:00", "clip2": "Clip 2 · standard · 2:00–4:00", "clip3": "Clip 3 · extended · 0:00–2:00"},
+           "clips": {"clip1": "Clip 1, standard (0:00–2:00)", "clip2": "Clip 2, standard (2:00–4:00)", "clip3": "Clip 3, extended (0:00–2:00)"},
            "dl": "Files of this clip", "f": {"mp4": "Video with mixed track", "descripciones": "Descriptions (WebVTT)", "subtitulos": "Subtitles (WebVTT)", "guion": "Script (TXT)"},
            "qa_h": "Quality control", "qa": ["Every description is checked against the frame it describes and the dialogue around it: no description overlaps speech in the standard version.", "Style guide in English and Spanish (what to describe, tense, names, on-screen text, what not to interpret).", "QA checklist signed per delivery; corrections within 5 business days are included.", "Proof of process: in P6, 66 of 66 descriptions reviewed, 0 seconds over dialogue."],
            "precio_h": "Partner rates (per finished minute)", "vol": "Volume: {a} min/month or more −{p}%.", "sla_h": "Turnaround", "sla_l": "Up to {m} minutes: {d} business days.", "sla_mas": "More than 300 minutes: agreed per project.",
            "test_h": "Free vendor test", "test": "Send me the test file you give new vendors: I return it in your format and timeline, with the QA checklist. That's how I'd like to be evaluated.",
            "docs_h": "Documents for vendor onboarding", "caso": "Full case study: audio description with AI and human review (P6)",
            "foot": "Jeremy López · Jeiperd Solutions · Dominican Republic (UTC-4)", "credito": "Samples: Sintel © Blender Foundation, durian.blender.org, CC BY 3.0. Descriptions: Jeremy López, CC BY 3.0."},
-    "es": {"path": "/es/audiodescripcion/", "other": "/vendors/audio-description/", "ol": "English", "title": "Audiodescripción y subtítulos en español · subcontratista para proveedores de accesibilidad",
-           "desc": "Subcontratista para proveedores de accesibilidad, agencias de localización y productoras de video: audiodescripción en español e inglés (estándar y extendida), subtítulos en español y traducción de subtítulos, con su marca, en WebVTT, pista mezclada y guion.",
+    "es": {"path": "/es/audiodescripcion/", "other": "/vendors/audio-description/", "ol": "English", "title": "Audiodescripción en español para proveedores | Jeiperd",
+           "desc": "Audiodescripción en español e inglés con su marca para proveedores de accesibilidad: WebVTT, pista mezclada y guion, desde US$8 el minuto. Pida una prueba.",
            "skip": "Saltar al contenido", "tag": "N8 · Para proveedores", "reg": "WCAG 2.1 AA · 1.2.5 Audiodescripción (grabada)",
-           "h1": "La audiodescripción en español es difícil de conseguir. Yo la entrego, y en inglés también, con su marca.",
-           "hero": "Soy subcontratista de proveedores de accesibilidad, agencias de localización y productoras de video educativo. La IA hace el borrador y la voz; yo soy hispanohablante nativo y reviso cada descripción contra la imagen y el diálogo. Recibe descripciones en WebVTT, la pista mezclada y el guion, en su formato.",
+           "h1": "Audiodescripción en español e inglés con su marca para proveedores de accesibilidad",
+           "hero": "La audiodescripción en español es difícil de conseguir. Yo la entrego, y en inglés también, con su marca. Soy subcontratista de proveedores de accesibilidad, agencias de localización y productoras de video educativo. La IA hace el borrador y la voz; yo soy hispanohablante nativo y reviso cada descripción contra la imagen y el diálogo. Recibe descripciones en WebVTT, la pista mezclada y el guion, en su formato, para el criterio 1.2.5 de WCAG 2.1 AA (audiodescripción, grabada).",
            "cta": "Vea las muestras", "cta2": "Pida una prueba de proveedor gratis",
            "mapa_h": "Dónde van las descripciones: clip 1, primeros 2 minutos (datos reales)", "mapa_dlg": "Diálogo", "mapa_ad": "Descripciones", "mapa_nota": "{d} descripciones colocadas en los huecos de {s} líneas de diálogo; ninguna se pisa con el diálogo.",
            "cap_h": "Qué entrego", "cap": [("Idiomas", "Español e inglés (español latino por defecto; de España si lo pide). La audiodescripción en español es el hueco que casi ningún proveedor cubre."),
@@ -60,7 +60,7 @@ T = {
                                            ("PDF accesibles (ADA Title II)", "Remediación a PDF/UA-1 con revisión humana, US$300–900 por 20 documentos. En P18, 20 de 20 PDF remediados pasaron veraPDF (de los originales, 0 de 20)."),
                                            ("Marca blanca", "Su marca y su relación con el cliente. Nunca contacto a sus clientes.")],
            "muestras_h": "Muestras", "muestras_p": "«Sintel» (© Blender Foundation, CC BY 3.0), audiodescrito con mi pipeline de P6. Elija clip e idioma. Active «Descripciones (texto)» para leer las descripciones mientras mira.",
-           "clips": {"clip1": "Clip 1 · estándar · 0:00–2:00", "clip2": "Clip 2 · estándar · 2:00–4:00", "clip3": "Clip 3 · extendida · 0:00–2:00"},
+           "clips": {"clip1": "Clip 1, estándar (0:00–2:00)", "clip2": "Clip 2, estándar (2:00–4:00)", "clip3": "Clip 3, extendida (0:00–2:00)"},
            "dl": "Archivos de este clip", "f": {"mp4": "Video con pista mezclada", "descripciones": "Descripciones (WebVTT)", "subtitulos": "Subtítulos (WebVTT)", "guion": "Guion (TXT)"},
            "qa_h": "Control de calidad", "qa": ["Cada descripción se comprueba contra el fotograma que describe y el diálogo de alrededor: en la versión estándar ninguna se pisa con el diálogo.", "Guía de estilo en español e inglés (qué describir, tiempo verbal, nombres, texto en pantalla, qué no interpretar).", "Lista de control de calidad firmada en cada entrega; las correcciones en los 5 días hábiles siguientes están incluidas.", "Prueba del proceso: en P6, 66 de 66 descripciones revisadas, 0 segundos encima del diálogo."],
            "precio_h": "Tarifas para socios (por minuto terminado)", "vol": "Volumen: {a} min/mes o más −{p} %.", "sla_h": "Plazos", "sla_l": "Hasta {m} minutos: {d} días hábiles.", "sla_mas": "Más de 300 minutos: se acuerda por proyecto.",
@@ -118,8 +118,8 @@ def page(lang: str) -> str:
     textos = {"descripciones": "Descripciones (texto)" if es else "Descriptions (text)", "subtitulos": "Subtítulos" if es else "Subtitles"}
     return head(lang, t) + f"""</head><body><a class="skip" href="#main">{t["skip"]}</a>
 <header class="hallmark"><div class="bar"><span class="tag">{t["tag"]}</span><a href="{t["other"]}" hreflang="{"es" if lang == "en" else "en"}" lang="{"es" if lang == "en" else "en"}">{t["ol"]}</a></div>
-<div class="hero"><p class="registro">{t["reg"]}</p><h1>{E(t["h1"])}</h1><p>{E(t["hero"])}</p>
-<p class="acciones"><a class="cta" href="#muestras">{t["cta"]}</a><a class="cta sec" href="mailto:{MAIL}?subject={"Prueba%20de%20proveedor" if es else "Vendor%20test"}">{t["cta2"]}</a></p>
+<div class="hero"><h1>{E(t["h1"])}</h1><p>{E(t["hero"])}</p>
+<p class="acciones"><a class="cta" href="mailto:{MAIL}?subject={"Prueba%20de%20proveedor" if es else "Vendor%20test"}">{t["cta2"]}</a><a href="#muestras">{t["cta"]}</a></p>
 <figure class="mapa-fig">{svg}<figcaption>{E(nota)}</figcaption></figure></div></header>
 <main id="main" class="wrap">
 <section aria-labelledby="h-cap"><h2 id="h-cap">{t["cap_h"]}</h2><div class="caps">{cap}</div></section>
@@ -131,7 +131,7 @@ def page(lang: str) -> str:
 <section aria-labelledby="h-qa"><h2 id="h-qa">{t["qa_h"]}</h2><ul class="note">{"".join(f"<li>{E(x)}</li>" for x in t["qa"])}</ul></section>
 <section aria-labelledby="h-pr"><h2 id="h-pr">{t["precio_h"]}</h2><div class="tabla"><table><tbody>{pr}</tbody></table></div><p>{E(vol)}</p>
 <h3>{t["sla_h"]}</h3><ul>{sla}</ul></section>
-<section aria-labelledby="h-test"><h2 id="h-test">{t["test_h"]}</h2><p class="lead">{E(t["test"])}</p><p><a class="cta" href="mailto:{MAIL}?subject={"Prueba%20de%20proveedor" if es else "Vendor%20test"}">{t["cta2"]}</a> <a href="{CAL}">15 min</a></p></section>
+<section aria-labelledby="h-test"><h2 id="h-test">{t["test_h"]}</h2><p class="lead">{E(t["test"])}</p><p><a href="mailto:{MAIL}?subject={"Prueba%20de%20proveedor" if es else "Vendor%20test"}">{t["cta2"]}</a> <a href="{CAL}">15 min</a></p></section>
 <section aria-labelledby="h-docs"><h2 id="h-docs">{t["docs_h"]}</h2><ul>{docs}</ul></section>
 </main><footer class="wrap"><p>{t["foot"]} · <a href="{REPO}">GitHub</a></p><p class="credito">{E(t["credito"])}</p></footer><script src="/muestras.js"></script></body></html>"""
 
