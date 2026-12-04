@@ -1,0 +1,18 @@
+{
+  "/": [
+    {"q": "How much does Spanish audio description cost per finished minute for an accessibility or localization vendor?", "a": "Standard audio description is US$8.00 per finished minute and extended audio description is US$13.00. Volume discounts are 10% at 60 minutes a month or more and 20% at 200 minutes a month or more."},
+    {"q": "How long does a white-label audio description subcontractor take to deliver 120 minutes of video?", "a": "Up to 120 minutes is delivered in 5 business days. Up to 30 minutes takes 3 business days, up to 300 minutes takes 8, and anything over 300 minutes is agreed per project."},
+    {"q": "What files do I get from an audio description subcontractor, and can they follow my templates?", "a": "You get a WebVTT description track, a mixed audio track and full video, the script in TXT or DOCX, and SRT/VTT subtitles. Everything follows your templates and file naming."},
+    {"q": "Can I test a Spanish audio description vendor before sending client work?", "a": "Yes, the vendor test is free. Send the test file you give new vendors and it comes back in your format and timeline, with the QA checklist."},
+    {"q": "Is the audio description voice synthetic or human, and can I get Spain Spanish instead of Latin American?", "a": "The voice is synthetic by default and human-recorded on request. Spanish is Latin American by default, with Spain Spanish available on request."},
+    {"q": "What is the difference between AI-only audio description and AI with native-speaker review?", "a": "Here AI drafts and voices, and a native Spanish speaker checks every description against the frame and the dialogue, so none overlaps speech in the standard version. In the P6 case study, 66 of 66 descriptions were reviewed with 0 seconds over dialogue."}
+  ],
+  "/es/": [
+    {"q": "¿Cuánto cuesta por minuto la audiodescripción en español para un proveedor de accesibilidad o una agencia de localización?", "a": "La audiodescripción estándar cuesta US$8,00 por minuto terminado y la extendida US$13,00. Hay descuento por volumen: 10 % desde 60 minutos al mes y 20 % desde 200 minutos al mes."},
+    {"q": "¿Cuánto tarda un subcontratista de audiodescripción en marca blanca en entregar 120 minutos de video?", "a": "Hasta 120 minutos se entregan en 5 días hábiles. Hasta 30 minutos tardan 3 días hábiles, hasta 300 minutos 8, y más de 300 minutos se acuerda por proyecto."},
+    {"q": "¿Qué archivos recibo de un subcontratista de audiodescripción y puede usar mis plantillas?", "a": "Recibe una pista de descripciones WebVTT, la pista de audio mezclada y el video completo, el guion en TXT o DOCX y subtítulos SRT/VTT. Todo con sus plantillas y su forma de nombrar archivos."},
+    {"q": "¿Puedo probar a un proveedor de audiodescripción en español antes de pasarle trabajo de clientes?", "a": "Sí, la prueba de proveedor es gratis. Envíe el archivo de prueba que da a sus proveedores nuevos y se lo devuelvo en su formato y plazo, con la lista de control de calidad."},
+    {"q": "¿La voz de la audiodescripción es sintética o humana, y puede ser español de España en vez de latino?", "a": "La voz es sintética por defecto y grabada por una persona si lo pide. El español es latino por defecto y de España si lo pide."},
+    {"q": "¿Qué diferencia hay entre una audiodescripción hecha solo con IA y una con revisión de un hispanohablante nativo?", "a": "Aquí la IA hace el borrador y la voz, y un hispanohablante nativo revisa cada descripción contra la imagen y el diálogo, así que en la versión estándar ninguna se pisa con el diálogo. En el caso P6 se revisaron 66 de 66 descripciones, con 0 segundos encima del diálogo."}
+  ]
+}
