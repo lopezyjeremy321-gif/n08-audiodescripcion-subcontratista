@@ -1,0 +1,29 @@
+{
+ "nodos": [
+  {
+   "@type": "Service",
+   "name": "Spanish audio description for accessibility vendors",
+   "description": "White-label audio description in Spanish and English for accessibility vendors: WebVTT, mixed track and script, from US$8 a minute. Request a free test.",
+   "url": "https://n08-audiodescripcion-subcontratista.vercel.app/",
+   "serviceType": "Spanish audio description for accessibility vendors",
+   "areaServed": "Remote",
+   "offers": {
+    "@type": "Offer",
+    "price": "8",
+    "priceCurrency": "USD",
+    "description": "From US$8 per minute of audio description, as published on the page",
+    "url": "https://n08-audiodescripcion-subcontratista.vercel.app/"
+   }
+  },
+  {
+   "@type": "SoftwareSourceCode",
+   "name": "Spanish audio description for accessibility vendors (demo code)",
+   "codeRepository": "https://github.com/lopezyjeremy321-gif/n08-audiodescripcion-subcontratista",
+   "url": "https://n08-audiodescripcion-subcontratista.vercel.app/",
+   "description": "Public source code of the demo shown on this page."
+  }
+ ],
+ "rutas": [
+  "/"
+ ]
+}
