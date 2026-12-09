@@ -79,7 +79,7 @@ def _org() -> dict:
     org = {"@type": "ProfessionalService", "@id": url + "#org", "name": n.get("nombre") or "Jeiperd Solutions", "url": url,
            "email": n.get("email") or "jeremy@jeiperdservices.com",
            "founder": {"@type": "Person", "name": n.get("fundador") or "Jeremy López"},
-           "availableLanguage": n.get("idiomas") or ["en", "es"]}
+           "knowsLanguage": n.get("idiomas") or ["en", "es"]}
     logo = n.get("logo")
     if logo and logo.startswith("https://jeiperdsolutions.com/"):
         # el logo de la web principal solo se publica si el archivo existe en jeiperd-web (hoy da 404)
@@ -89,6 +89,10 @@ def _org() -> dict:
             logo = None
     if logo:
         org["logo"] = logo
+    # image y priceRange: avisos de Rich Results en LocalBusiness. El rango sale de _creem-catalogo.json
+    # (de $40/mes del informe de marca blanca a $6.000 de la auditoria de accesibilidad grande).
+    org["image"] = logo or "https://jeiperdsolutions.com/img/og.jpg"
+    org["priceRange"] = n.get("rango_precios") or "$40–$6,000"
     if n.get("telefono"):
         org["telephone"] = n["telefono"]
     d = n.get("direccion") or {}

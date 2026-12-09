@@ -1,5 +1,8 @@
 # N8 · Audiodescripción y subtítulos ES/EN como subcontratista
 
+> **¿Lo quieres hecho en tu negocio?** Este repositorio es la demo de un servicio de Jeiperd Solutions:
+> [Todos los servicios](https://jeiperd-servicios.vercel.app/es/todos-los-servicios/) · [English](https://jeiperd-servicios.vercel.app/all-services/)
+
 Negocio de Jeremy como **subcontratista de marca blanca** para proveedores de accesibilidad, agencias de localización (LSP) y productoras de video educativo de EE. UU.: audiodescripción en español e inglés (estándar y extendida), subtítulos en español y traducción de subtítulos EN→ES. Se apoya en la prueba técnica **PP6** (`pp06-audiodescripcion-ia`).
 
 Página para socios: https://n08-audiodescripcion-subcontratista.vercel.app/es/audiodescripcion/ · English: https://n08-audiodescripcion-subcontratista.vercel.app/vendors/audio-description/
