@@ -7,7 +7,7 @@
 > Hi {{nombre}}, I'm a subcontractor for audio description in English and Spanish (standard and extended) and Spanish subtitles. Spanish AD is hard to source, so I thought it might fill a gap in your vendor pool.
 > I'm a native Spanish speaker; AI helps me draft and voice, and I review every description against the picture and the dialogue. Delivery as WebVTT descriptions, mixed track and script, white-label, in your style guide.
 > Samples (Sintel, CC BY 3.0) and process: {{url}}/vendors/audio-description/
-> I'd be glad to do your vendor test. — Jeremy López · Jeiperd Solutions · [postal address] · Reply "no" and I won't follow up.
+> I'd be glad to do your vendor test. — Jeremy López · Jeiperd Solutions · Calle María Teresa Mirabal, Santo Domingo Este 11802, República Dominicana · Reply "no" and I won't follow up.
 
 ## Correo a una LSP (EN)
 **Subject:** EN↔ES audio description and subtitle translation for your media projects
