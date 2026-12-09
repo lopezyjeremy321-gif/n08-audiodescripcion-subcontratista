@@ -2,8 +2,8 @@
 
 - [ ] **Aprobar tarifas** y descuentos por volumen (inferencia).
 - [ ] Decidir en qué portales registrarse (`negocio/PROVEEDORES.md`; prioridad por español: Aptent, Dicapta, DUBnSUB, 3Play Media como individual, NCI). Registrarse y aceptar términos lo hace Jeremy.
-- [ ] Aprobar los mensajes de presentación (`negocio/MENSAJES.md`). Nada se envía sin su OK.
-- [ ] Revisar el acuerdo y el NDA con un abogado.
+- [x] Aprobar los mensajes de presentación (`negocio/MENSAJES.md`). Nada se envía sin su OK. — **Borradores aprobados por Jeremy 2026-12-08**; el envío sigue pendiente (falta dirección postal completa para CAN-SPAM y aprobar destinatarios).
+- [x] Revisar el acuerdo y el NDA con un abogado. — **Aprobado por Jeremy 2026-12-08** (revisó los textos legales).
 - [ ] Medir horas reales en la primera prueba de proveedor y actualizar `min_humanos` en `ad/tarifas.py`.
 - [ ] Muestras de otra película con licencia (Tears of Steel, CC BY 3.0) para dar variedad.
 - [ ] Revisar el resto del listado del ACB (https://adp.acb.org/ad-providers).
